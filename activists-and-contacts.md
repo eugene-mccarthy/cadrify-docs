@@ -5,49 +5,61 @@ icon: people-group
 
 # Activists and contacts
 
-The People section is the CRM for party members, volunteers and supporters who aren't primarily known through the electoral register.
+The **People** section is your CRM — a central record of party members, volunteers and supporters who aren't primarily known through the electoral register. Anyone you recruit on the doorstep, at an event or via a form ends up here.
 
 ---
 
 ## Browsing contacts
 
-The People tab shows a paginated, searchable list of all contacts in the group. Filter by:
+Go to **People** in the sidebar. The contacts tab shows a paginated, searchable list of everyone in your group.
 
-- Tags
-- Custom field values
-- Electoral area: ward, local authority district or constituency
-- Membership status
-- Saved filter
+{% hint style="info" %}
+**Screenshot:** The contacts list, showing a table of names, emails, tags and membership status. The search bar and filter panel are visible on the left.
+{% endhint %}
+
+You can filter by:
+
+- **Tags**: for example "door-knock volunteer" or "newsletter subscriber"
+- **Custom field values**: any field your group has defined
+- **Electoral area**: ward, local authority district or constituency
+- **Membership status**
+- **Saved filter**: a named AND/OR rule you've built and saved
 
 ---
 
-## Creating and editing a contact
+## Creating a contact
 
-Any organiser can create a contact. The form collects name, email, phone, address, tags and any custom field values.
+Click **New contact**. Fill in as much as you know: name, email, phone, address, tags and any custom field values. Only the name is required.
 
-Edit an existing contact from their detail page.
+{% hint style="info" %}
+**Screenshot:** The new contact form, showing name, email, phone and address fields, a tag input and a list of custom fields.
+{% endhint %}
+
+---
+
+## Editing a contact
+
+Click any contact in the list to open their detail page. Click **Edit** to update their details. All changes are logged in the audit trail.
 
 ---
 
 ## Tags
 
-Tags are short labels applied to contacts, for example "door-knock volunteer" or "newsletter subscriber". Any organiser can create a new tag inline when editing a contact.
+Tags are short labels — for example "door-knock volunteer", "social media" or "newsletter". Any organiser can create a new tag by typing it into the tag field when editing a contact. Tags can be used to filter your contacts list and to build saved filters for phonebanking campaigns.
 
 ---
 
 ## Custom fields
 
-Your group can define custom fields on contacts: text, number, date, boolean or select. Once created, a field appears on every contact form and can be used in filters and CSV exports.
+Your group can define custom fields on contacts: text, number, date, yes/no or a dropdown list. Once created, a field appears on every contact form and can be used in filters and CSV exports.
+
+To manage custom fields, go to **People → Settings → Custom fields**.
 
 ---
 
 ## Saved filters
 
-A saved filter is a named AND/OR rule set covering tags, custom field values, geographic area and membership status. Once saved, a filter can be:
-
-- Applied to the contacts list to show matching contacts
-- Used as the call list for a phonebanking campaign
-- Used for a targeted email
+A saved filter is a named rule set that you can apply to your contacts list or use as a phonebanking call list. Build one using AND/OR logic across tags, custom fields, geographic area and membership status.
 
 A count preview shows how many contacts match before you save.
 
@@ -55,21 +67,32 @@ A count preview shows how many contacts match before you save.
 
 ## CSV import
 
-1. Upload your CSV file.
-2. Preview the first rows in the browser.
-3. Drag column headers to map them to contact fields.
-4. Run the import.
+To import contacts from a spreadsheet:
 
-A summary shows created and updated records. Tags can be created automatically during import: a column value creates the tag and applies it to matching rows.
+1. Go to **People → Import**.
+2. Upload your CSV file.
+3. The first rows appear in a preview table.
+4. Drag the column headers to map them to contact fields (name, email, phone, address, and so on).
+5. Run the import.
+
+A summary shows how many records were created and how many were updated. Tags can be created automatically: a column's values become tag names and are applied to the matching contacts.
+
+{% hint style="info" %}
+**Screenshot:** The import mapping view, showing the first rows of the uploaded file and a set of target field dropdowns to map each column to.
+{% endhint %}
 
 ---
 
 ## CSV export
 
-All contacts, or a filtered subset, can be exported as a CSV with name, email, phone, address, tags and custom field values.
+Click **Export** on the contacts list to download all contacts, or apply a filter first to export a matching subset. The export includes name, email, phone, address, tags and custom field values.
 
 ---
 
 ## Linking to the electoral register
 
-From the People tab, search the electoral register to find the elector record for a contact. Once linked, their electoral history and canvass contacts appear alongside their CRM profile.
+From a contact's detail page, use **Find on register** to search for the elector record for that person. Once linked, their electoral history and any canvass contacts appear alongside their CRM profile.
+
+{% hint style="info" %}
+**Screenshot:** The contact detail page, showing the Find on register panel with a name search and a matched elector record below.
+{% endhint %}

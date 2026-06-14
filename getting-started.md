@@ -7,38 +7,66 @@ icon: rocket-launch
 
 ## Signing in
 
-Go to `/auth/login`, enter your email address and password. That's it for most users.
+Go to the Cadrify login page. Enter your email address and password, then click **Sign in**.
 
-After too many failed attempts, your account is locked. An unlock email arrives automatically.
+{% hint style="info" %}
+**Screenshot:** The login page, showing the email and password fields and the Sign in button.
+{% endhint %}
 
-### Magic link
+If you enter the wrong password too many times, your account locks automatically. An unlock email arrives in your inbox straight away — click the link to regain access.
 
-You can skip the password entirely. On the login page, click **Send magic link** and we'll email you a time-limited sign-in link. Click it and you're in. This is the easiest option for volunteers who don't log in often.
+---
+
+### Magic link (no password needed)
+
+On the login page, click **Send magic link**. Enter your email address and click Send. A sign-in link arrives in your inbox within a minute. Click it and you're in — no password required.
+
+This is the easiest option for volunteers who don't log in often.
+
+{% hint style="info" %}
+**Screenshot:** The magic link request form, with the email field and Send button.
+{% endhint %}
+
+---
 
 ### First time? You were invited
 
-If an admin sent you an invitation email, click the setup link, choose a password and you'll land straight in the app with the role already assigned.
+If an admin sent you an invitation email, click the setup link in that email. Choose a password on the page that opens and you'll land straight in the app, with your role already set up. You don't need to do anything else.
+
+---
 
 ### Forced password reset
 
-If an admin has reset your password on your behalf, you'll be redirected to a password-change screen on your next login. Choose a new one to continue. It only happens once.
+If an admin has reset your password, you'll be sent to a password-change screen the next time you log in. Set a new password to continue. This only happens once.
 
 ---
 
 ## Choosing your organisation and group
 
-Most users belong to one organisation and one group (branch). If that's you, this step is skipped automatically.
+Most users belong to one organisation and one group (called a branch). If that's you, this step is skipped automatically — you go straight to the app.
 
-If you have access to more than one, a picker appears right after login. It shows every organisation and its groups as a tree. Select the combination you want to work in. That becomes your active context for the session, and you can switch at any time from the switcher in the top navigation bar.
+If you have access to more than one, a picker appears after login. It shows every organisation and its groups as a tree. Select the combination you want to work in.
+
+{% hint style="info" %}
+**Screenshot:** The organisation and group picker, showing a tree of organisations and their child groups.
+{% endhint %}
+
+You can switch at any time using the switcher in the top navigation bar.
 
 ---
 
 ## Your profile
 
-Edit your profile at `/auth/profile`.
+Edit your profile by clicking your name or avatar in the top navigation bar, then selecting **Profile**.
 
-- **Display name and email**: how you appear in the app and where notifications go
-- **Password**: change it at any time
-- **Avatar**: upload a profile image
-- **Theme**: light, dark or follow the system
+{% hint style="info" %}
+**Screenshot:** The profile page, showing the display name, email, password change form, avatar upload area and theme selector.
+{% endhint %}
+
+From here you can:
+
+- **Display name and email**: change how you appear in the app and where notifications go
+- **Password**: update it at any time
+- **Avatar**: upload a profile photo
+- **Theme**: choose light mode, dark mode or follow your device's system setting
 - **Accessibility preferences**: adjust the display to suit you

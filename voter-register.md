@@ -5,45 +5,82 @@ icon: address-book
 
 # Voter register
 
+The voter register is your full list of electors, imported from the CSV or XLSX file your local authority sends out. It's the foundation for door-knocking rounds, GOTV and elector browsing.
+
+Find it under **Campaigns → Data** in the sidebar.
+
+---
+
 ## Importing a register
 
-The import wizard handles the CSV or XLSX file delivered by your local authority.
+### Step 1: Upload
 
-### Upload
+Go to **Campaigns → Data → Imports → New import**.
 
-Upload the file, then select which ward or wards the data covers and the register date (the snapshot date on the file).
+{% hint style="info" %}
+**Screenshot:** The new import page, showing the file upload area and the register date picker.
+{% endhint %}
 
-### Column mapping
+Upload your CSV or XLSX file. Also set:
 
-The system shows the first rows of your file. Drag column headers to map them to known fields: name, address, polling number, date of birth and so on.
+- **Register date**: the snapshot date printed on the file from your local authority
+- **Geographic scope**: whether the file covers a ward, a local authority district or a constituency — and which one
 
-Save the mapping and it'll be reused for future imports from the same council.
+If you've uploaded a file with the same column layout before, the system applies your saved mapping automatically and you can skip straight to reviewing and committing.
 
-### Committing the import
+### Step 2: Column mapping
 
-For small files, the import runs in the browser tab and shows a progress indicator. For large files, it's queued as a background job. You can leave the page and return. Job status is shown on the import history page.
+The import shows the first rows of your file. For each column in your file, select the matching field in Cadrify (name, address, polling number, date of birth, registration status and so on). Required fields are marked.
+
+{% hint style="info" %}
+**Screenshot:** The column mapping view, showing the first rows of the uploaded file as a preview table and a set of dropdowns to map each source column to a target field.
+{% endhint %}
+
+Save the mapping. Cadrify will reuse it the next time you upload a file with the same columns from the same council.
+
+You can also choose whether this is a **full refresh** (the file replaces all existing records in the scope) or an **incremental update** (new and changed records are merged in, existing records not in the file are left alone).
+
+### Step 3: Commit
+
+Review the summary — total rows, matched records and any validation warnings — then click **Commit**.
+
+For small files, the import completes immediately and you'll see a result summary. For large files, the import runs as a background job. You can leave the page and return — the job's progress is shown on the imports history page.
+
+{% hint style="info" %}
+**Screenshot:** The import confirmation screen, showing a summary of rows parsed, records to be created, records to be updated and any warnings, with a Commit button.
+{% endhint %}
 
 ---
 
 ## Matching and deduplication
 
-The import uses probabilistic matching to detect when an incoming elector is the same person as an existing record, for example the same name and address with a slightly different spelling.
+When an incoming elector looks like an existing record — same name and address with a slightly different spelling, for example — the import uses probabilistic matching to decide whether they're the same person.
 
-Matches above the confidence threshold are applied automatically. Borderline matches go to a review queue.
+High-confidence matches are applied automatically. Borderline matches go to a review queue.
 
 ### Match review
 
-The review queue shows uncertain matches side by side: the existing record on the left, the incoming record on the right. For each pair, choose one option.
+Go to **Campaigns → Data → Match review** to work through uncertain matches.
 
-- **Link**: same person, merge the records
-- **Keep separate**: different people, leave as two records
+{% hint style="info" %}
+**Screenshot:** The match review view, showing two records side by side — the existing record on the left and the incoming record on the right — with Link, Keep separate and Skip buttons.
+{% endhint %}
+
+For each pair:
+
+- **Link**: same person — merge the records
+- **Keep separate**: different people — leave them as two distinct records
 - **Skip**: come back to this one later
 
 ---
 
 ## Browsing the register
 
-The elector browser is a searchable, filterable table of all electors in your group's geographic scope.
+Go to **Campaigns → Data → Electors** for a searchable, filterable table of all electors in your group's geographic scope.
+
+{% hint style="info" %}
+**Screenshot:** The elector browser, showing a table of electors with columns for name, address, ward, registration status and last canvass contact. The search bar and filter dropdowns are at the top.
+{% endhint %}
 
 Search by name, postcode or street. Filter by ward, registration status (active or deregistered) or marker.
 
@@ -53,19 +90,23 @@ Search by name, postcode or street. Filter by ward, registration status (active 
 
 Click any elector to open their detail page:
 
-- Current registration details: name, address, polling number and date of birth
-- All previous canvass contacts with G-score, notes, date and door-knocker
-- Registration history
-- Linked activist contact record, if one exists
+{% hint style="info" %}
+**Screenshot:** An elector detail page, showing their registration details at the top, a timeline of canvass contacts below and a link to their activist contact record on the right.
+{% endhint %}
+
+- **Registration details**: name, address, polling number and date of birth
+- **Canvass contacts**: every contact recorded for this elector, with G-score, notes, date and door-knocker
+- **Registration history**: changes to their registration over time
+- **Linked activist contact record**, if one exists in your CRM
 
 ---
 
 ## Editing an elector
 
-Data managers and admins can correct an elector's name, address, date of birth, register number or status. All changes are logged in the audit trail.
+Data managers and admins can correct an elector's name, address, date of birth, polling number or status. Click **Edit** on the elector detail page. All changes are logged in the audit trail.
 
 ---
 
 ## Bulk status updates
 
-From the elector browser, select multiple electors and bulk-set them as active or deregistered. This handles erasure requests or mass-deregistration after a ward review.
+From the elector browser, tick the checkboxes next to one or more electors and use the **Bulk action** dropdown to set them as active or deregistered. This is useful after receiving erasure requests or following a ward review from your local authority.

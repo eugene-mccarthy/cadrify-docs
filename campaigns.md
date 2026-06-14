@@ -5,68 +5,99 @@ icon: flag
 
 # Campaigns
 
-A campaign is the core organising container for a ward. Canvass rounds, GOTV operations, leaflet drops and phonebanking all live inside one.
+A campaign is the container for all your organising work in a ward. Door-knocking rounds, GOTV, leaflet drops and phonebanking all live inside one.
 
-***
+---
 
 ## Campaign types
 
-| Type       | Purpose                                                          |
-| ---------- | ---------------------------------------------------------------- |
-| Target     | Active campaign with full campaign functionality.                |
-| Non-target | No active work. Supports paperwork completion, but nothing else. |
-| Multi-ward | Umbrella grouping of sub-campaigns                               |
+| Type | Purpose |
+|---|---|
+| Target | Active campaign with full functionality: canvassing, GOTV, leaflet drops, phonebanking and posters. |
+| Non-target | No active canvassing. Supports paperwork completion only. |
+| Multi-ward | An umbrella that groups a set of single-ward campaigns under one name and code. |
 
-***
+---
 
 ## Creating a campaign
 
-Go to **Campaigns → New campaign**. Give it a name, select the ward through the lookup, choose a type and link it to a group.
+Go to **Campaigns** in the sidebar, then click **New campaign**.
 
-Most campaigns are single-ward. Multi-ward campaigns group a set of single-ward campaigns under one name and code.
+{% hint style="info" %}
+**Screenshot:** The new campaign form, showing the name field, ward lookup, campaign type selector and group assignment dropdown.
+{% endhint %}
 
-***
+Fill in:
+
+1. **Name**: a short label for the campaign, for example "Holloway North 2026"
+2. **Ward**: type a ward name to search and select
+3. **Type**: target, non-target or multi-ward
+4. **Group**: which of your groups owns this campaign
+
+Most campaigns are single-ward. Multi-ward campaigns group a set of single-ward campaigns under one name.
+
+---
 
 ## Campaign dashboard
 
-The dashboard shows how a campaign is performing at a glance:
+The campaign dashboard shows at a glance how the campaign is performing.
 
-* Total electors, doors knocked and conversations held
-* G-score distribution across strong and weak supporters, undecideds and opposers
-* Known voters: those confirmed as supporters or certain to vote
-* Round overview: how many rounds have been generated, coverage per round and when each was last knocked
+{% hint style="info" %}
+**Screenshot:** The campaign dashboard, showing total electors, doors knocked, the G-score bar chart, known voters count and round overview table.
+{% endhint %}
 
-The trend chart shows doors knocked per day or per week. Use it to read momentum over time.
+It includes:
 
-***
+- **Total electors, doors knocked and conversations held**
+- **G-score distribution**: how many electors are recorded as strong supporters, weak supporters, undecided, weak opposition or strong opposition
+- **Known voters**: electors confirmed as supporters or certain to vote
+- **Round overview**: how many rounds are active, how much each covers and when it was last knocked
+
+The **trend chart** shows doors knocked per day or per week, so you can read momentum over time.
+
+---
 
 ## Filters
 
-Before you create a door-knocking round, you'll may want to target a subset of electors based on your data.
+Filters let you target a subset of electors before you create a round or assign phonebanking. For example, you could create a round that only includes electors not yet contacted, or supporters in a particular street.
 
-Build a filter using the drag-and-drop logic builder. Each filter can be saved, named and reused. A count preview shows how many electors match before you commit.
+{% hint style="info" %}
+**Screenshot:** The filter builder, showing a set of condition rows (ward, last contact, G-score) connected by AND/OR logic, with a count preview at the bottom.
+{% endhint %}
 
-When assigning a round to an activist, you as assign a filter from the dropdown list.
+To build a filter:
 
-***
+1. Open the campaign and go to the **Filters** tab.
+2. Use the drag-and-drop logic builder to add conditions. Each condition can be based on ward, G-score, last contact date, registration status and more.
+3. A count preview shows how many electors match before you save.
+4. Give the filter a name and save it.
+
+Saved filters can be:
+
+- Applied when generating a round, so only matching electors are included
+- Used as the call list for a phonebanking campaign
+
+When assigning a round to a door-knocker, you assign a filter from the dropdown list.
+
+---
 
 ## Exporting a campaign summary
 
-Two export formats are available:
+From the campaign dashboard, click **Export** to download:
 
-* **XLSX**: stats and elector data
-* **PDF**: a formatted summary sheet with trend graphs
+- **XLSX**: elector data and canvass statistics in a spreadsheet
+- **PDF**: a formatted summary sheet with trend graphs, suitable for sharing
 
-***
+---
 
 ## Linking to an election
 
-Campaigns can be linked to a Democracy Club ballot. This is required before GOTV, verification and paperwork features become available.&#x20;
+Campaigns must be linked to a Democracy Club ballot before GOTV, verification and paperwork features become available.
 
-Once linked, the campaign shows the election date and polling stations can be imported.
+To link: go to the campaign's **Settings** tab, click **Link ballot** and search for the election by ward name. Once linked, the election date appears on the dashboard and polling stations can be imported.
 
-***
+---
 
-## Door-knocker performance (admin only)
+## Door-knocker performance (organisers only)
 
-A matrix view shows how each door-knocker is performing: contacts per hour, G-score distribution and persuasion rate. It's visible to organisers only and is never shown to volunteers.
+The **Canvasser intel** view shows a matrix of how each door-knocker is performing: contacts per hour, G-score distribution and persuasion rate. It's visible to organisers and admins only, never to volunteers.
