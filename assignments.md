@@ -11,11 +11,9 @@ An assignment is a task your organiser has given you. It might be a door-knock r
 
 Your assignments list is at **Assignments** in the top navigation bar. Active assignments appear at the top. Completed and dismissed ones sit below.
 
-{% hint style="info" %}
-**Screenshot:** The assignments page, showing two active assignment cards at the top (one for a door-knock round, one for a leaflet drop) and a completed assignment below.
-{% endhint %}
+<figure><img src=".gitbook/assets/IMG_0782.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
----
+***
 
 ## Working through an assignment
 
@@ -27,11 +25,7 @@ When all the work is done, the assignment is marked complete. You can also mark 
 
 To remove an assignment from your active list without completing it, use **Dismiss**. The work isn't deleted — your organiser can still see it.
 
-{% hint style="info" %}
-**Screenshot:** An assignment card, showing the task title, type badge, progress bar and the Mark done and Dismiss buttons.
-{% endhint %}
-
----
+***
 
 ## The pending badge
 
