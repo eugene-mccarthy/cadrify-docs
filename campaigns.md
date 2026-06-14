@@ -1,11 +1,11 @@
 ---
-description: Create and manage campaigns — the core organising container for a ward.
+description: Create and manage campaigns, the core organising container for a ward.
 icon: flag
 ---
 
 # Campaigns
 
-A campaign is the primary organising container for electoral or development work in a ward. Everything else — canvass rounds, GOTV, leaflet drops — lives inside a campaign.
+A campaign is the core organising container for a ward. Canvass rounds, GOTV operations, leaflet drops and phonebanking all live inside one.
 
 ---
 
@@ -13,16 +13,16 @@ A campaign is the primary organising container for electoral or development work
 
 | Type | Purpose |
 |---|---|
-| **Target** | Active campaign with full canvassing and GOTV |
-| **Development** | Being built out; canvassing enabled |
-| **Non-target** | No active work; kept for reference |
-| **Multi-ward** | Umbrella grouping of sub-campaigns |
+| Target | Active campaign with full canvassing and GOTV |
+| Development | Being built out. Canvassing enabled. |
+| Non-target | No active work. Kept for reference. |
+| Multi-ward | Umbrella grouping of sub-campaigns |
 
 ---
 
 ## Creating a campaign
 
-Go to **Campaigns → New campaign**. Enter a name, select the ward (by GSS code lookup), choose a type, and link it to a group.
+Go to **Campaigns → New campaign**. Give it a name, select the ward by GSS code lookup, choose a type and link it to a group.
 
 Most campaigns are single-ward. Multi-ward campaigns group a set of single-ward campaigns under one name and code.
 
@@ -30,52 +30,53 @@ Most campaigns are single-ward. Multi-ward campaigns group a set of single-ward 
 
 ## Campaign dashboard
 
-Each campaign has a dashboard showing:
+The dashboard shows how a campaign is performing at a glance:
 
-- Total electors, doors knocked, conversations held
-- G-score distribution (strong/weak supporters, undecideds, opposers)
-- Known voters (confirmed supporters or certain voters)
-- Round overview — how many rounds generated, coverage, and the date each round was last knocked
+- Total electors, doors knocked and conversations held
+- G-score distribution across strong and weak supporters, undecideds and opposers
+- Known voters: those confirmed as supporters or certain to vote
+- Round overview: how many rounds have been generated, coverage per round and when each was last knocked
 
-The trend chart shows doors knocked per day or week so you can see momentum over time.
+The trend chart shows doors knocked per day or per week. Use it to read momentum over time.
 
 ---
 
 ## Campaign filters
 
-Before running a canvass round you'll usually want to target a subset of electors — only certain streets, only people never contacted before, or only strong supporters.
+Before you create a canvass round, you'll usually want to target a subset of electors. Only certain streets, perhaps, or only electors who have never been contacted, or only strong supporters.
 
-Filters are built with a drag-and-drop AND/OR logic builder. Each filter can be saved, named, and reused. A preview shows how many electors match before you commit.
+Build a filter using the AND/OR logic builder. Each filter can be saved, named and reused. A count preview shows how many electors match before you commit.
 
 ---
 
 ## Exporting a campaign summary
 
-Campaigns can be exported as:
+Two export formats are available:
 
-- **XLSX** — stats and elector data
-- **PDF** — a formatted summary sheet with trend graphs, useful for regional reporting
+- **XLSX**: stats and elector data
+- **PDF**: a formatted summary sheet with trend graphs, useful for regional reporting
 
 ---
 
 ## Nomination papers
 
-For election campaigns, Cadrify can generate nomination papers:
+For election campaigns, Cadrify generates completed nomination papers ready for printing and signing.
 
-1. Open the nomination form builder inside a campaign.
-2. Fill in candidate details — name, address, elector number.
-3. Enter proposers and seconders.
-4. The system generates a completed PDF, ready for printing and signing.
-5. Batch export a full set of papers as a single ZIP.
+1. Open the nomination form builder inside the campaign.
+2. Fill in the candidate's details: name, address and elector number.
+3. Enter the proposers and seconders.
+4. Download the completed PDF.
 
----
-
-## Linking to an election (Democracy Club)
-
-Campaigns can be linked to a Democracy Club ballot. This is required for GOTV features. Once linked, the campaign shows the election date and polling stations become available for import.
+Batch-export a full set of papers as a single ZIP.
 
 ---
 
-## Canvasser intelligence (organiser only)
+## Linking to an election
 
-A matrix view shows how each door-knocker performs: contacts per hour, G-score distribution, persuasion rate. This is visible to organisers only — it's never shown to volunteers.
+Campaigns can be linked to a Democracy Club ballot. This is required before GOTV features become available. Once linked, the campaign shows the election date and polling stations can be imported.
+
+---
+
+## Door-knocker performance (organiser only)
+
+A matrix view shows how each door-knocker is performing: contacts per hour, G-score distribution and persuasion rate. It's visible to organisers only and is never shown to volunteers.

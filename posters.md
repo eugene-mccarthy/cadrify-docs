@@ -7,27 +7,24 @@ icon: sign-posts
 
 ## Requesting a poster site
 
-Any campaign user can mark an address as a poster site — a householder who has agreed to display a poster. This creates a poster request.
-
-Go to the address in the campaign and tap **Add poster site**.
+Any campaign user can mark an address as a poster site when a householder agrees to display one. Go to the address in the campaign and tap **Add poster site**. This creates a request.
 
 ---
 
 ## Poster rounds
 
-An organiser creates a poster round — a list of addresses to deliver to — and assigns it to a volunteer.
+Organisers create a poster round, a list of addresses to deliver to, and assign it to a volunteer.
 
 ---
 
-## Delivery workflow
+## Delivering posters
 
-1. Open your poster assignment.
-2. You'll see a map and list of addresses to visit.
-3. At each address, mark the poster as **Delivered**.
-4. If you can't complete a delivery, leave a note for your organiser.
+Open your poster assignment. You'll see a map and a list of addresses.
+
+At each address, tap **Mark as delivered**. If you can't complete a delivery, leave a note for your organiser.
 
 ---
 
 ## Undoing a delivery
 
-If you marked a delivery by mistake, you can reverse it within the current session.
+Marked a delivery by mistake? You can reverse it within the current session.

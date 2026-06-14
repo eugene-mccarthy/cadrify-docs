@@ -1,5 +1,5 @@
 ---
-description: User management, group structure, background jobs, and data quality tools.
+description: User management, group structure, background jobs and data quality tools.
 icon: gear
 ---
 
@@ -9,24 +9,24 @@ icon: gear
 
 ## User management
 
-Manage all users in your organisation at `/auth/users`:
+Manage all users in your organisation at `/auth/users`.
 
-- **Create a user** — sends an invite email
-- **Activate or deactivate** a user
-- **Reset a password**
-- **Assign roles**
-- **Cancel outstanding invites**
+- **Create a user**: sends an invite email
+- **Activate or deactivate**: controls access without deleting the account
+- **Reset a password**: the user is prompted to set a new one on next login
+- **Assign roles**: see [Roles and permissions](roles-and-permissions.md)
+- **Cancel invites**: withdraws an outstanding invitation before it's accepted
 
 ---
 
 ## Group and geography management
 
-Manage the group hierarchy and geographic assignments:
+Build and maintain the group hierarchy and geographic assignments.
 
 - Create child groups (sub-branches)
-- Assign wards, LADs, and constituencies to groups by GSS code search
+- Assign wards, local authority districts and constituencies to groups by GSS code search
 - Remove geography assignments
-- View the group tree
+- View the full group tree
 
 Once a ward is assigned to a group, all organisers in that group can run campaigns in that ward.
 
@@ -34,35 +34,33 @@ Once a ward is assigned to a group, all organisers in that group can run campaig
 
 ## Background jobs
 
-The job runner dashboard shows all registered background jobs. You can:
+The job runner dashboard shows all registered background jobs.
 
 - Start a job manually
-- See the status of running jobs (with progress where the job reports it)
+- Monitor a running job's progress, streamed in real time
 - Cancel a running job
-
-Job progress streams in real time — no need to reload.
 
 ---
 
 ## Democracy Club sync
 
-The admin panel shows the Democracy Club integration status:
+The admin panel shows the status of the Democracy Club integration:
 
 - Last successful sync date
-- Cursor position (how far through DC's event stream the sync has consumed)
-- Record counts (elections, candidates, polling stations)
+- Cursor position: how far through Democracy Club's event stream the sync has consumed
+- Record counts for elections, candidates and polling stations
 
 ---
 
 ## Geography file status
 
-Shows which boundary files are loaded (ward, LAD, constituency) and when last updated. Missing boundaries prevent map views from working.
+Shows which boundary files are loaded (ward, local authority district and constituency) and when each was last updated. Missing boundaries prevent map views from working.
 
 ---
 
 ## Census data status
 
-Shows which census datasets have been imported (OA-level population, ethnicity, age, housing tenure) and when. Missing census data prevents the Insights section from showing.
+Shows which census datasets are imported (output-area-level population, ethnicity, age and housing tenure) and when. Missing census data prevents the Insights section from loading.
 
 ---
 
@@ -70,10 +68,10 @@ Shows which census datasets have been imported (OA-level population, ethnicity, 
 
 When the geocoder proposes a new address-to-UPRN match it can't confirm automatically, it creates a proposal for admin review.
 
-Each proposal shows the address text and the proposed UPRN side by side. Admins accept (apply the link permanently) or reject (discard the proposal). Batch accept/reject is available for high-confidence sets.
+Each proposal shows the address text and the proposed UPRN side by side. Accept to apply the link permanently or reject to discard it. Batch accept and reject are available for high-confidence sets.
 
 ---
 
 ## Google Maps API key
 
-Admins can configure a Google Maps API key for per-address geocoding. Without a key, the system falls back to Nominatim, which is less precise for individual addresses.
+Configure a Google Maps API key for address-level geocoding. Without a key, the system uses Nominatim, which is less precise for individual addresses.

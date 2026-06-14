@@ -5,7 +5,7 @@ icon: chart-bar
 
 # Insights and demographics
 
-The Insights section provides demographic context for wards, helping organisers understand who they're campaigning to.
+The Insights section gives demographic context for wards, helping organisers understand who they're campaigning to.
 
 ---
 
@@ -17,30 +17,24 @@ The landing page lists all boroughs (local authority districts) in your organisa
 
 ## Borough ward breakdown
 
-The ward table lists every ward in the borough with columns for:
+The ward table lists every ward in the borough with columns for population, electorate size, age distribution, ethnic composition, housing tenure and census benchmark scores.
 
-- Population and electorate size
-- Age distribution
-- Ethnic composition
-- Housing tenure
-- Census benchmark scores
-
-Filter the table along any dimension. Use **Find similar wards** to identify other wards with comparable demographics — useful when prioritising where to focus effort.
+Filter along any dimension. The **Find similar wards** feature identifies other wards with comparable demographics, useful when prioritising where to focus effort.
 
 ---
 
 ## Ward detail
 
-Click any ward to see its detailed demographics — charts and tables for age, ethnicity, housing tenure, employment, and education, benchmarked against the borough and national averages.
+Click any ward to see detailed demographics: charts and tables for age, ethnicity, housing tenure, employment and education, benchmarked against the borough and national averages.
 
 ---
 
-## Output area drill-down map
+## Output area drill-down
 
-Below the ward view, an interactive map shows Output Areas (small census units of around 300 households) within the ward. Click any OA to see its specific demographic breakdown. Use this to identify micro-pockets within a ward that differ sharply from the average.
+Below the ward view, an interactive map shows Output Areas within the ward. These are small census units of around 300 households each. Click any one to see its specific demographic breakdown. Use this to identify micro-pockets within a ward that differ sharply from the average.
 
 ---
 
 ## Election results map
 
-A choropleth map showing results for the next scheduled election across all wards in scope. Wards are coloured by result or swing, helping you prioritise where effort will have the most impact.
+A choropleth map shows results for the next scheduled election across all wards in scope. Wards are coloured by result or swing. Use it to prioritise where effort will have the most impact.
